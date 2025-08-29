@@ -37,7 +37,5 @@ LocalStorage API → Save and load data offline
 
 🔍 Filters for categories & monthly reports
 
-👨‍💻 Author
 
-Made with ❤️ by Shaik Abdulla
 
